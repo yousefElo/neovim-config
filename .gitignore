@@ -1,0 +1,12 @@
+# Packer compiled file
+plugin/packer_compiled.lua
+
+# Backup files
+*.bak
+*.swp
+*.swo
+*~
+
+# Plugin directory (plugins will be installed via Packer)
+pack/
+
